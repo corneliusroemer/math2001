@@ -350,14 +350,14 @@ Exercises
         ext x
         cases x <;> exhaust
 
-2. Consider the function :math:`u:\mathbb{R}\to\mathbb{R}` defined by, :math:`u(x)=5x+1`. Write
-   down a function :math:`v:\mathbb{R}\to\mathbb{R}` which is inverse to :math:`u`, and prove it.
+2. Consider the function :math:`u:\mathbb{Q}\to\mathbb{Q}` defined by, :math:`u(x)=5x+1`. Write
+   down a function :math:`v:\mathbb{Q}\to\mathbb{Q}` which is inverse to :math:`u`, and prove it.
 
    .. code-block:: lean
 
-      def u (x : ℝ) : ℝ := 5 * x + 1
+      def u (x : ℚ) : ℚ := 5 * x + 1
 
-      noncomputable def v (x : ℝ) : ℝ := sorry
+      def v (x : ℚ) : ℚ := sorry
 
       example : Inverse u v := by
         sorry

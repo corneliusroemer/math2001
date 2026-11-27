@@ -348,7 +348,7 @@ then ``exhaust``:
       example : {-1, 2, 4, 4} ∪ {3, -2, 2} = sorry := by check_equality_of_explicit_sets
 
 2. Write in an explicitly-listed finite set without repeats, or :math:`\emptyset`, which is equal
-   to :math:`\{-1,2,4,4\}\cup\{3,-2,2\}`.  When you have the correct answer, the given Lean proof
+   to :math:`\{0,1,2,3,4\}\cap\{0,2,4,6,8\}`.  When you have the correct answer, the given Lean proof
    will work.
 
    .. code-block:: lean

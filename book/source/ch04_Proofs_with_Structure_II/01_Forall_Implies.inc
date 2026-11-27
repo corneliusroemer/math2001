@@ -109,7 +109,7 @@ Example
 
 .. admonition:: Problem
 
-   Let :math:`a` be real number whose square is at most 2, and which is greater than or equal to
+   Let :math:`a` be a real number whose square is at most 2, and which is greater than or equal to
    any real number whose square is at most 2. [#]_ Let :math:`b` be another real number with the same
    two properties.  Prove that :math:`a=b`.
 

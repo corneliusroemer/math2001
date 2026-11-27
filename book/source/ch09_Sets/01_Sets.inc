@@ -242,7 +242,7 @@ element of the other.
 .. admonition:: Solution
 
    We will show that there exists a natural number :math:`x` such that :math:`2\mid x` and
-   :math:`4\not\mid 6`.
+   :math:`4\not\mid x`.
 
    Indeed, let us show that :math:`6` has this property.  We have that :math:`6=2\cdot 3`, so
    :math:`2\mid 6`, and :math:`4\cdot 1 < 6 < 4 \cdot 2`, so :math:`4\not\mid 6`.

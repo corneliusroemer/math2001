@@ -325,7 +325,7 @@ denoted :math:`n!`.
    .. math::
 
       0!&=1 \\
-      \text{for }n:\mathbb{N},\quad(n+1)! &= (n + 1) ⬝ n!
+      \text{for }n:\mathbb{N},\quad(n+1)! &= (n + 1)\cdot n!
 
 .. code-block:: lean
 

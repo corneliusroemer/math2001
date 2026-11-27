@@ -427,7 +427,7 @@ Example
 .. admonition:: Problem
 
    Consider the function :math:`g:\mathbb{R}^2\to \mathbb{R}^2` defined by,
-   :math:`g(x,y)=(y,x)`.  Show that :math:`g\circ g=\operatorname{Id}_\mathbb{R}`.
+   :math:`g(x,y)=(y,x)`.  Show that :math:`g\circ g=\operatorname{Id}_{\mathbb{R}^2}`.
 
 .. admonition:: Solution
 

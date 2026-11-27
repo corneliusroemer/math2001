@@ -331,7 +331,7 @@ the universe set.
 Exercises
 ~~~~~~~~~
 
-For the first five problems, I provide a tactic ``check_equality_of_explicit_sets`` which will prove
+For the first four problems, I provide a tactic ``check_equality_of_explicit_sets`` which will prove
 the statement if you have formulated it correctly.  This tactic simply runs ``ext``, then ``dsimp``,
 then ``exhaust``:
 

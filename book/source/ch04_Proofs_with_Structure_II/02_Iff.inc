@@ -364,7 +364,7 @@ prove the theorem from :numref:`Example %s <even_or_odd>` whose proof we skipped
 
    If :math:`n\equiv 0\mod 2`, then :math:`n` is even, and we are done.
 
-   If :math:`n\equiv 0\mod 2`, then :math:`n` is odd, and we are done.
+   If :math:`n\equiv 1\mod 2`, then :math:`n` is odd, and we are done.
 
 Write this in Lean using the lemmas ``Int.odd_iff_modEq`` and ``Int.even_iff_modEq`` from
 :numref:`Example %s <odd_iff_modeq>` and :numref:`Example %s <even_iff_modeq>`, together with the

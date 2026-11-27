@@ -127,8 +127,8 @@ Example
    :math:`n=2k+1`.  Therefore :math:`n-1=2k`, so :math:`n-1` is divisible by 2, so
    :math:`n\equiv 1\mod 2`.
 
-   Conversely, suppose that :math:`n\equiv 1\mod 2`.  Then :math:`2\mid n -1`, so there exists an
-   integer :math:`k` such :math:`n-1=2k`.  Thus :math:`n=2k+1` and so :math:`n` is odd.
+   Conversely, suppose that :math:`n\equiv 1\mod 2`.  Then there exists an
+   integer :math:`k` such that :math:`n-1=2k`.  Thus :math:`n=2k+1` and so :math:`n` is odd.
 
 We name this example ``Int.odd_iff_modEq`` for future use.
 

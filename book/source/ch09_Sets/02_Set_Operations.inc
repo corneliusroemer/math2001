@@ -203,7 +203,7 @@ no elements.
 .. admonition:: Problem
 
    Show that
-   :math:`\{n:\mathbb{Z}\mid n\equiv 1\mod 5\}\cap\{n:\mathbb{N}\mid n\equiv 1\mod 5\}=\emptyset`.
+   :math:`\{n:\mathbb{Z}\mid n\equiv 1\mod 5\}\cap\{n:\mathbb{Z}\mid n\equiv 2\mod 5\}=\emptyset`.
 
 Let's consider the Lean proof first.  We can write something like this:
 

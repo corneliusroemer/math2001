@@ -606,7 +606,10 @@ following identity.
 
    We prove this by strong induction on :math:`b`.   Suppose that for all
    integers :math:`x` and :math:`y` with :math:`|y|<|b|`, it is true that
-   :math:`0 \le  \operatorname{gcd}(x, y)`.
+
+   .. math::
+
+      L(x,y)x+R(x,y)y=\operatorname{gcd}(x,y).
 
    **Case 1** (:math:`0<b`): Let :math:`q=\operatorname{div}(a,b)` and let
    :math:`r=\operatorname{mod}(a,b)`, so that :math:`a=r+bq` (by :numref:`Example %s <mod_add_div>`).

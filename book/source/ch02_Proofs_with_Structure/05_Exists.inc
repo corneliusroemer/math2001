@@ -88,7 +88,7 @@ such that :math:`at<0`".  As before we break it apart and then follow earlier me
       0&<-xt\\
       &=x(-t)
 
-   and :math:`0 \le x`, so :math:`0 < -t`, so :math:`t<0`, so :math:`t\ne 0`,
+   and :math:`0 \le x`, so :math:`0 < -t`, so :math:`t<0`, so :math:`t\ne 0`.
 
 Here is a partial solution in Lean (using ``obtain`` for the first step to break apart the
 existential, and then again later to perform the case division). Case 2 is missing; do that

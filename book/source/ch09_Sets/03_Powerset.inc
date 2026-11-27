@@ -206,12 +206,12 @@ Exercises
       example : ¬ Injective r := by
         sorry
 
-2. Consider the sequence :math:`U_n` of sets of integers defined recursively by,
+2. Consider the sequence :math:`(U_n)` of sets of integers defined recursively by,
 
    .. math::
 
       U_0&=\mathbb{Z} \\
-      \text{for }n:\mathbb{N},\quad U_{n+1} &=\{x:\mathbb{Z}\mid \exists \ y\in U_n, x = 2y \}
+      \text{for }n:\mathbb{N},\quad U_{n+1} &=\{x:\mathbb{Z}\mid \exists \ y\in U_n, x = 2y \}.
 
    Show that for all natural numbers :math:`n`, :math:`U_n=\{x:\mathbb{Z}\mid 2^n\mid x\}`.
 

@@ -381,7 +381,7 @@ Exercises
         sorry
 
 5. Let :math:`f : X \to Y` be a surjective function.  Show that there exists a function
-   :math:`g : Y \to Z`, such that :math:`f \circ g=\operatorname{Id}_Y`.
+   :math:`g : Y \to X`, such that :math:`f \circ g=\operatorname{Id}_Y`.
 
    .. code-block:: lean
 

@@ -273,13 +273,13 @@ the incorrect solution in Lean, and check that Lean complains.
 
 .. code-block:: lean
 
-   example {t : ℚ} (ht : t ≥ 10) : t ^ 2 - 3 * t - 17 ≥ 5 :=
+   example {t : ℝ} (ht : t ≥ 10) : t ^ 2 - 3 * t + 17 ≥ 5 :=
      calc
-       t ^ 2 - 3 * t - 17
-         = t * t - 3 * t - 17 := by sorry
-       _ ≥ 10 * t - 3 * t - 17 := by sorry
-       _ = 7 * t - 17 := by sorry
-       _ ≥ 7 * 10 - 17 := by sorry
+       t ^ 2 - 3 * t + 17
+         = t * t - 3 * t + 17 := by sorry
+       _ ≥ 10 * t - 3 * t + 17 := by sorry
+       _ = 7 * t + 17 := by sorry
+       _ ≥ 7 * 10 + 17 := by sorry
        _ ≥ 5 := by sorry
 
 Example

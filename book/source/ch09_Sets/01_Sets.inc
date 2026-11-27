@@ -408,11 +408,11 @@ Example
 
 .. admonition:: Problem
 
-   Prove  that :math:`\{1,3,6\} \subseteq\{x:\mathbb{Q} \mid t<10\}`.
+   Prove  that :math:`\{1,3,6\} \subseteq\{t:\mathbb{Q} \mid t<10\}`.
 
 .. admonition:: Solution
 
-   We must show that for all real numbers :math:`t`, if :math:`t=1` or :math:`t=3` or :math:`t=6`
+   We must show that for all rational numbers :math:`t`, if :math:`t=1` or :math:`t=3` or :math:`t=6`
    then :math:`t<10`.  Indeed, :math:`1<10`, :math:`3<10` and :math:`6<10`.
 
 .. code-block:: lean

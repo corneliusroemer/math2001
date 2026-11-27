@@ -97,4 +97,5 @@ def main():
         print(f"... ({len(d)} diff lines total)")
     sys.exit(1 if d else 0)
 
-main()
+if __name__ == "__main__":
+    main()

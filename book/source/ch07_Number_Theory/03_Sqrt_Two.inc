@@ -94,10 +94,8 @@ in this step has the name ``Nat.even_of_pow_even``.
          _ = k * (2 * k) := by ring
      cancel 2 * k at hk'
      have hk'' : k ≠ 0 := ne_of_gt hk'
-     have IH := irrat_aux b k -- inductive hypothesis
-     have : b ^ 2 ≠ 2 * k ^ 2 := IH hk''
+     have IH := irrat_aux b k hk'' -- inductive hypothesis
      contradiction
-   termination_by _ => b
 
 Finally, the main theorem is actually logically equivalent to ``irrat_aux``, and its proof consists
 of establishing this logical equivalence.

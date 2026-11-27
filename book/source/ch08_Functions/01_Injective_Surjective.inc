@@ -712,7 +712,7 @@ Exercises
          sorry
 
 17. Let :math:`f:\mathbb{Q}\to\mathbb{Q}` be a function which is *strictly monotone*; that is, for
-    all real numbers :math:`x` and :math:`y` with :math:`x<y`, it is true that :math:`f(x)<f(y)`.
+    all rational numbers :math:`x` and :math:`y` with :math:`x<y`, it is true that :math:`f(x)<f(y)`.
     Prove that :math:`f` is injective.
 
     You may wish to use the lemma ``lt_trichotomy``
@@ -721,7 +721,7 @@ Exercises
 
        lemma lt_trichotomy (x y : ℚ) : x < y ∨ x = y ∨ x < y :=
 
-    which gives a case division on the relative sizes of two real numbers.
+    which gives a case division on the relative sizes of two rational numbers.
 
     .. code-block:: lean
 

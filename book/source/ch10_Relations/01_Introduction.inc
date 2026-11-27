@@ -40,7 +40,7 @@ Example
 .. admonition:: Solution
 
    We must show that there exist natural numbers :math:`x` and :math:`y` such that, :math:`x\mid y`
-   and :math:`y\mid x`.  Indeed, we have :math:`2=1\cdot 2`, so :math:`1\mid 2`, and
+   and :math:`y\not \mid x`.  Indeed, we have :math:`2=1\cdot 2`, so :math:`1\mid 2`, and
    :math:`2\cdot 0<1<2\cdot 1`, so :math:`2\not \mid 1`.
 
 .. code-block:: lean

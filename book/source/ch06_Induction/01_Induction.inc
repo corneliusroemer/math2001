@@ -77,10 +77,10 @@ Example
    Suppose now that for some natural number :math:`k`, it is true that :math:`k` is either even or
    odd.
 
-   **Case 1** (:math:`k` is even): Then there exists an integer :math:`x` such that :math:`k=2x`, and
+   **Case 1** (:math:`k` is even): Then there exists a natural number :math:`x` such that :math:`k=2x`, and
    so :math:`k+1 = 2x+1`, so :math:`k+1` is odd.
 
-   **Case 2** (:math:`k` is odd): Then there exists an integer :math:`x` such that :math:`k=2x+1`,
+   **Case 2** (:math:`k` is odd): Then there exists a natural number :math:`x` such that :math:`k=2x+1`,
    and
 
    .. math::

@@ -364,7 +364,7 @@ listed, here 1, 2 and 3.  By definition, :math:`\{1,2,3\}` means
       x^2-x-2&=(-1)^2-(-1)-2\\
       &=0.
 
-   **Case 1** (:math:`x=2`): Then
+   **Case 2** (:math:`x=2`): Then
 
    .. math::
 

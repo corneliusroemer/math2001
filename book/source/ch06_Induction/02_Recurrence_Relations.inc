@@ -387,7 +387,7 @@ Concretely,
 
    so :math:`d` is a factor of :math:`(k+1)!`.
 
-   **Case 1** (:math:`d<k+1`): Then :math:`d\le k`, so by the inductive hypothesis :math:`d` is a
+   **Case 2** (:math:`d<k+1`): Then :math:`d\le k`, so by the inductive hypothesis :math:`d` is a
    factor of :math:`k!`.  Therefore there exists a natural number :math:`x` such that :math:`k!=dx`.
    We then have
 

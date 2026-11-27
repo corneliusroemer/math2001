@@ -159,7 +159,7 @@ Example
 .. admonition:: Problem
 
    Show that
-   :math:`\{n:\mathbb{Z}\mid n\text{ even}\}^{c}=\{n:\mathbb{N}\mid n\text{ odd}\}`.
+   :math:`\{n:\mathbb{Z}\mid n\text{ even}\}^{c}=\{n:\mathbb{Z}\mid n\text{ odd}\}`.
 
 .. admonition:: Solution
 

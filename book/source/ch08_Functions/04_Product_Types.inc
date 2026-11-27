@@ -620,7 +620,7 @@ Exercises
         sorry
 
 8. Consider the function :math:`h:\mathbb{R}^3\to \mathbb{R}^3` defined by,
-   :math:`h(x,y,z)=(y,z,x)`.  Show that :math:`h\circ h\circ h=\operatorname{Id}_\mathbb{R}`.
+   :math:`h(x,y,z)=(y,z,x)`.  Show that :math:`h\circ h\circ h=\operatorname{Id}_{\mathbb{R}^3}`.
 
    .. code-block:: lean
 

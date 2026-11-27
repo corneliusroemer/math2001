@@ -86,7 +86,7 @@ Example
 .. admonition:: Solution
 
    Let :math:`x_1` and :math:`x_2` be real numbers and suppose that :math:`q(x_1)=q(x_2)`.  Then
-   :math:`x_1+1=x_2+1`, so :math:`x_1=x_2`.
+   :math:`x_1+3=x_2+3`, so :math:`x_1=x_2`.
 
 Here is this solution in Lean.  Note that after unfolding the definition "injective" using the
 command ``dsimp [Injective]``, the goal state displays

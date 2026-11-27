@@ -510,8 +510,8 @@ Exercises
       example : ¬ Injective (fun (x : ℝ) ↦ 3) := by
         sorry
 
-3. Prove or disprove that the function :math:`x \mapsto 3x-1` from :math:`\mathbb{ℚ}` to
-   :math:`\mathbb{ℚ}` is injective.
+3. Prove or disprove that the function :math:`x \mapsto 3x-1` from :math:`\mathbb{Q}` to
+   :math:`\mathbb{Q}` is injective.
 
    (If you think it's true, prove it, by solving the first version below.  If you think it's false,
    solve the second version.)

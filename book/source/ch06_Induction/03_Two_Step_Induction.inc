@@ -526,7 +526,7 @@ Exercises
       p_1&=3\\
       \text{for }n:\mathbb{N},\quad p_{n+2}&=6p_{n+1}-p_n.
 
-   Prove that for all natural numbers :math:`m\geq 1`, :math:`p_m` is congruent to either 2 or 3
+   Prove that for all natural numbers :math:`m`, :math:`p_m` is congruent to either 2 or 3
    modulo 7.
 
    .. code-block:: lean

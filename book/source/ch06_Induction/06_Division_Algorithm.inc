@@ -148,7 +148,7 @@ Example
 
    We prove this by strong induction relative to the expression :math:`2n - d`.  Suppose that for all
    integers :math:`m` and :math:`c` with :math:`|2m - c|<|2n-d|`, it is true that
-   :math:`\operatorname{mod}(n, d) + d \cdot \operatorname{div}(n, d) = n`.
+   :math:`\operatorname{mod}(m, c) + c \cdot \operatorname{div}(m, c) = m`.
 
    **Case 1** (:math:`nd<0`): Then by the inductive hypothesis
 

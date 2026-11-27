@@ -91,8 +91,9 @@ such that :math:`at<0`".  As before we break it apart and then follow earlier me
    and :math:`0 \le x`, so :math:`0 < -t`, so :math:`t<0`, so :math:`t\ne 0`.
 
 Here is a partial solution in Lean (using ``obtain`` for the first step to break apart the
-existential, and then again later to perform the case division). Case 2 is missing; do that
-yourself.
+existential, and then again later to perform the case division). The case division comes from the
+lemma ``le_or_gt``, which says that if :math:`s` and :math:`t` are real numbers then
+either :math:`s \le t` or :math:`t < s`. Case 2 is missing; do that yourself.
 
 .. code-block:: lean
 
@@ -319,9 +320,8 @@ Exercises
 6. Let :math:`t` be a real number, and suppose that there exists a real number :math:`a`,
    such that :math:`at+1<a+t`.  Show that :math:`t\ne 1`.
 
-   As in :numref:`Example %s <existential_hypothesis_2>`, I used the lemma ``le_or_gt``, which says
-   that if :math:`s` and :math:`t` are real numbers then
-   either :math:`s \le t` or :math:`t < s`; it can be a useful case division.
+   As in :numref:`Example %s <existential_hypothesis_2>`, the lemma ``le_or_gt`` can provide a
+   useful case division.
 
    .. code-block:: lean
 

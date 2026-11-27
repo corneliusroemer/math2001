@@ -82,8 +82,9 @@ Example
 
    We now return to the original problem.  We must show that for all natural numbers :math:`x` and :math:`y`, if :math:`x\mid y` and :math:`y\mid x`, then :math:`x=y`.  Indeed, let :math:`x` and :math:`y` be natural numbers and suppose :math:`x\mid y` and :math:`y\mid x`. If
    :math:`x=0` then by (:math:`\star`) we are done; likewise if :math:`y=0`.  Otherwise, :math:`x>0`,
-   so since :math:`y\mid x` we have :math:`y\le x`, and :math:`y>0`,
-   so since :math:`x\mid y` we have :math:`x\le y`,  Putting these together, :math:`x=y`.
+   so since :math:`y\mid x` we have :math:`y\le x`
+   and :math:`y>0`,
+   and since :math:`x\mid y` we have :math:`x\le y`.  Putting these together, :math:`x=y`.
 
 .. code-block:: lean
 

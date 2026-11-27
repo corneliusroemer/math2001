@@ -46,7 +46,7 @@ Example
       contradiction.
 
 To write these proofs in Lean, notice the use of the tactic ``obtain`` in the injectivity problem to
-convert the hypothesis of a equality in a product type,
+convert the hypothesis of an equality in a product type,
 
 .. code-block:: text
 

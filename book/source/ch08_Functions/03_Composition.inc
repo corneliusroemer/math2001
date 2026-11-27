@@ -13,7 +13,7 @@ Definition
 
 .. code-block:: lean
 
-   def comp (f : X → Y) (g : Y → Z) (x : X) : Z := g (f x)
+   def comp (g : Y → Z) (f : X → Y) (x : X) : Z := g (f x)
 
 The composition of :math:`g : Y \to Z` with :math:`f : X \to Y` is denoted :math:`g \circ f` (in
 Lean, ``g ∘ f``).

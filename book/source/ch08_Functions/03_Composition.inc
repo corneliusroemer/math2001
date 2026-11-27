@@ -397,7 +397,7 @@ Exercises
         sorry
 
 7. Let :math:`f : X \to Y` and :math:`g_1, g_2 : Y \to X` be functions, with both :math:`g_1` and
-   :math:`g_1` inverse to :math:`f`.  Show that :math:`g_1=g_2`.
+   :math:`g_2` inverse to :math:`f`.  Show that :math:`g_1=g_2`.
 
    This problem says that if a function :math:`f` has an inverse, then that inverse is unique.
 

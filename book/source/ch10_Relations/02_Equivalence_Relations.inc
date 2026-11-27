@@ -67,7 +67,7 @@ Example
    :math:`\sim` is reflexive.
 
    For all integers :math:`x` and :math:`y`, we have that if :math:`x\sim y` then :math:`x^2=y^2`,
-   so :math:`y^2=x^2`, so :math:`y\sim z`.
+   so :math:`y^2=x^2`, so :math:`y\sim x`.
    Therefore the relation :math:`\sim` is symmetric.
 
    For all integers :math:`x`, :math:`y` and :math:`z`, we have that if :math:`x\sim y` and

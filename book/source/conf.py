@@ -1,0 +1,31 @@
+# Sphinx configuration for "The Mechanics of Proof".
+# Reconstructed from the published HTML (Sphinx 4.5, docutils 0.17.1, sphinx_rtd_theme 1.0).
+
+project = "The Mechanics of Proof"
+author = "Heather Macbeth"
+copyright = "2022-2024, Heather Macbeth.  All rights reserved"
+
+extensions = ["sphinx.ext.mathjax"]
+
+master_doc = "index"
+source_suffix = ".rst"
+exclude_patterns = ["_build", "**/*.inc"]
+
+# Lean code is highlighted with Pygments' Lean 3 lexer (alias "lean"), which is what the
+# published HTML was produced with; Pygments >= 2.18 still maps "lean" to it.
+highlight_language = "lean"
+pygments_style = "sphinx"
+
+numfig = True
+numfig_secnum_depth = 1
+
+html_theme = "sphinx_rtd_theme"
+html_title = "The Mechanics of Proof, by Heather Macbeth"
+html_static_path = ["_static"]
+html_css_files = ["css/custom.css"]
+html_favicon = "_static/favicon.ico"
+
+latex_engine = "xelatex"
+latex_documents = [
+    ("latexindex", "mechanics_of_proof.tex", "The Mechanics of Proof", "Heather Macbeth", "manual"),
+]

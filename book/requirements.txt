@@ -1,0 +1,13 @@
+# Versions matching the published HTML; Sphinx 4.x needs Python <= 3.12.
+sphinx==4.5.0
+docutils==0.17.1
+sphinx_rtd_theme==1.0.0
+pygments==2.11.2
+jinja2<3.1
+alabaster<0.7.14
+sphinxcontrib-applehelp==1.0.4
+sphinxcontrib-devhelp==1.0.2
+sphinxcontrib-htmlhelp==2.0.1
+sphinxcontrib-qthelp==1.0.3
+sphinxcontrib-serializinghtml==1.1.5
+sphinxcontrib-jsmath==1.0.1

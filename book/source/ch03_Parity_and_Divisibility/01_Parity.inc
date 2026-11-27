@@ -430,4 +430,4 @@ Exercises
 .. rubric:: Footnotes
 
 .. [#] Exercise taken from Hammack,
-   `Book of Proof <https://www.people.vcu.edu/~rhammack/BookOfProof/>`_, Chapter 9.
+   `Book of Proof <https://archive.org/details/book-of-proof-3rd-edition-2018-richard-hammack>`_, Chapter 9.

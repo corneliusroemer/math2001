@@ -572,4 +572,4 @@ Exercises
 .. rubric:: Footnotes
 
 .. [#] Example adapted from Hammack,
-   `Book of Proof <https://www.people.vcu.edu/~rhammack/BookOfProof/>`_, Section 10.5.
+   `Book of Proof <https://archive.org/details/book-of-proof-3rd-edition-2018-richard-hammack>`_, Section 10.5.

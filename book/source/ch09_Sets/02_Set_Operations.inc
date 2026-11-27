@@ -104,10 +104,10 @@ Example
 
 .. admonition:: Solution
 
-   We will show that for all real numbers :math:`t`, if :math:`t` is -2 or 3 and :math:`t^2=9` then
+   We will show that for all rational numbers :math:`t`, if :math:`t` is -2 or 3 and :math:`t^2=9` then
    :math:`0<t`.
 
-   Indeed, let :math:`t` be a real number and suppose that :math:`t` is -2 or 3 and :math:`t^2=9`.
+   Indeed, let :math:`t` be a rational number and suppose that :math:`t` is -2 or 3 and :math:`t^2=9`.
 
    **Case 1** (:math:`t=-2`): We then have that
 

@@ -719,7 +719,7 @@ Exercises
 
     .. code-block:: lean
 
-       lemma lt_trichotomy (x y : ℚ) : x < y ∨ x = y ∨ x < y :=
+       lemma lt_trichotomy (x y : ℚ) : x < y ∨ x = y ∨ y < x :=
 
     which gives a case division on the relative sizes of two rational numbers.
 

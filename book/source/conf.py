@@ -11,7 +11,8 @@ project = "The Mechanics of Proof"
 author = "Heather Macbeth"
 copyright = "2022-2024, Heather Macbeth.  All rights reserved"
 
-extensions = ["sphinx.ext.mathjax"]
+# imgconverter turns the SVG figures into PNG for the LaTeX build; HTML is unaffected.
+extensions = ["sphinx.ext.mathjax", "sphinx.ext.imgconverter"]
 
 master_doc = "index"
 source_suffix = ".rst"
@@ -38,3 +39,17 @@ latex_documents = [
 ]
 # The published HTML has every non-ASCII character as a numeric entity.
 html_output_encoding = "ascii"
+
+# \frontmatter, \mainmatter and \appendix (raw LaTeX in the sources) need the book class.
+latex_docclass = {"manual": "book"}
+latex_elements = {
+    # Glyphs the default LaTeX fonts lack: ⦍ ⦐ (custom notation in some Lean code blocks)
+    # and ℚ written directly inside math.
+    "preamble": r"""
+\usepackage{newunicodechar}
+\newfontfamily\mathsymbolfont{Noto Sans Math}
+\newunicodechar{⦍}{{\mathsymbolfont ⦍}}
+\newunicodechar{⦐}{{\mathsymbolfont ⦐}}
+\newunicodechar{ℚ}{\ifmmode\mathbb{Q}\else{\mathsymbolfont ℚ}\fi}
+""",
+}

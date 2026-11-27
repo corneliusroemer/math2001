@@ -10,8 +10,12 @@ that those files `.. include::` were reconstructed from the HTML.
 ```sh
 uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -r requirements.txt
 make html SPHINXBUILD=.venv/bin/sphinx-build        # -> _build/html
-make latexpdf SPHINXBUILD=.venv/bin/sphinx-build    # needs xelatex + latexmk
+make latexpdf SPHINXBUILD=.venv/bin/sphinx-build    # -> _build/latex/mechanics_of_proof.pdf
 ```
+
+The PDF needs XeLaTeX, latexmk, ImageMagick with librsvg (SVG figures) and the Noto Sans Math
+font; on Debian/Ubuntu: `texlive-xetex texlive-latex-extra texlive-fonts-recommended latexmk
+tex-gyre fonts-freefont-otf fonts-noto-core xindy imagemagick librsvg2-bin`.
 
 ## How faithful it is
 

@@ -434,7 +434,7 @@ Here is the full proof in Lean.
    end
    termination_by gcd_dvd_right a b => b ; gcd_dvd_left a b => b
 
-There is a new tactic in the above proof: ``set``, which introduce a short name for a long
+There is a new tactic in the above proof: ``set``, which introduces a short name for a long
 expression (typically one which occurs frequently and you are tired of typing out in full).  Notice
 how the goal state changes before and after its use.
 

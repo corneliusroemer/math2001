@@ -203,14 +203,14 @@ an exact formula.
 
    .. math::
 
-      P_{a,0}&=1\\
+      P_{a,0} \ a! \ 0! &=1 \cdot a! \cdot 1\\
       &= (a+0)!,
 
    and for all :math:`b`,
 
    .. math::
 
-      P_{0,b+1}&=1\\
+      P_{0,b+1} \ 0! \ (b+1)! &=1 \cdot 1 \cdot (b+1)!\\
       &= (0+(b+1))!.
 
    Now let :math:`a` and :math:`b` be natural numbers and suppose that for all :math:`x` and

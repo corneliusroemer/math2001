@@ -75,7 +75,7 @@ such that :math:`at<0`".  As before we break it apart and then follow earlier me
 
 .. admonition:: Solution
 
-   Let :math:`x` be a real number such that :math:`xt<0`. We consider separately the cases
+   By hypothesis there is a real number, call it :math:`x`, such that :math:`xt<0`. We consider separately the cases
    :math:`x\le 0` and :math:`0<x`.
 
    **Case 1** (:math:`x \le 0`):  We have :math:`0<(-x)t` and :math:`0 \le -x`, so we have that

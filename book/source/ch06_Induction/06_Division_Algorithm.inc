@@ -294,7 +294,7 @@ Example
 
    **Case 4** (:math:`0\le nd\le d^2` and :math:`n\ne d`): We have that :math:`n-d\le 0`, since
    :math:`d(n-d)\le 0` and by hypothesis :math:`0<d`. Therefore :math:`n\le d`. Also, by hypothesis,
-   :math:`n\ne d`.  Combining these, we have that :math:`n< d`.
+   :math:`n\ne d`.  Combining these, we have that :math:`\operatorname{mod}(n, d)= n<d`.
 
 .. code-block:: lean
 

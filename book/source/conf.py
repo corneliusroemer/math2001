@@ -1,3 +1,8 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.abspath("_pygments"))
+
 # Sphinx configuration for "The Mechanics of Proof".
 # Reconstructed from the published HTML (Sphinx 4.5, docutils 0.17.1, sphinx_rtd_theme 1.0).
 
@@ -14,10 +19,11 @@ exclude_patterns = ["_build", "**/*.inc"]
 # Lean code is highlighted with Pygments' Lean 3 lexer (alias "lean"), which is what the
 # published HTML was produced with; Pygments >= 2.18 still maps "lean" to it.
 highlight_language = "lean"
-pygments_style = "sphinx"
 
 numfig = True
 numfig_secnum_depth = 1
+
+pygments_style = "lean_book_style.LeanBookStyle"
 
 html_theme = "sphinx_rtd_theme"
 html_title = "The Mechanics of Proof, by Heather Macbeth"
@@ -29,3 +35,5 @@ latex_engine = "xelatex"
 latex_documents = [
     ("latexindex", "mechanics_of_proof.tex", "The Mechanics of Proof", "Heather Macbeth", "manual"),
 ]
+# The published HTML has every non-ASCII character as a numeric entity.
+html_output_encoding = "ascii"

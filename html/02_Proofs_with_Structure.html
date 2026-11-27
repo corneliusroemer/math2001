@@ -17,7 +17,7 @@
         <script src="_static/jquery.js"></script>
         <script src="_static/underscore.js"></script>
         <script src="_static/doctools.js"></script>
-        <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <script async="async" src="_static/mathjax/tex-mml-chtml.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -312,7 +312,7 @@ h3 : m + 3 &#8804; 9
 &#8866; m &#8804; 6
 </pre></div>
 </div>
-<p>The fact <span class="math notranslate nohighlight">\(m + 3 &#8804; 9\)</span>, which was established by the calc block and given the name <code class="docutils literal notranslate"><span class="pre">h3</span></code>, is
+<p>The fact <span class="math notranslate nohighlight">\(m + 3 \le 9\)</span>, which was established by the calc block and given the name <code class="docutils literal notranslate"><span class="pre">h3</span></code>, is
 now available as an additional fact to use in future steps, and indeed it is used in the next step
 (<code class="docutils literal notranslate"><span class="pre">addarith</span> <span class="pre">[h3]</span></code>).</p>
 </section>
@@ -644,7 +644,7 @@ But I do need to explicitly mention the name of the lemma,</p>
 </div>
 <div class="admonition-solution admonition">
 <p class="admonition-title">Solution</p>
-<p>It suffices to prove that both <span class="math notranslate nohighlight">\(a ^ 2 \le 0\)</span> and <span class="math notranslate nohighlight">\(a ^ 2 &#8805; 0\)</span>.  The second is clear
+<p>It suffices to prove that both <span class="math notranslate nohighlight">\(a ^ 2 \le 0\)</span> and <span class="math notranslate nohighlight">\(a ^ 2 \ge 0\)</span>.  The second is clear
 since squares are nonnegative.  For the first,</p>
 <div class="math notranslate nohighlight">
 \[\begin{split}a ^ 2 &amp;\le a ^ 2 + b ^ 2\\
@@ -692,7 +692,7 @@ second (you&#8217;ll need the lemma <code class="docutils literal notranslate"><
 </pre></div>
 </div>
 </li>
-<li><p>Let <span class="math notranslate nohighlight">\(s\)</span> be a rational number for which <span class="math notranslate nohighlight">\(3s &#8804; -6\)</span> and
+<li><p>Let <span class="math notranslate nohighlight">\(s\)</span> be a rational number for which <span class="math notranslate nohighlight">\(3s \le -6\)</span> and
 <span class="math notranslate nohighlight">\(2s \ge -4\)</span>. Show that <span class="math notranslate nohighlight">\(s=-2\)</span>.</p>
 <p>You will probably use the lemma <code class="docutils literal notranslate"><span class="pre">le_antisymm</span></code>, stating if <span class="math notranslate nohighlight">\(x\le y\)</span> and
 <span class="math notranslate nohighlight">\(x\ge y\)</span> then <span class="math notranslate nohighlight">\(x = y\)</span>.</p>
@@ -1022,7 +1022,7 @@ sub-proof with the symbol <code class="docutils literal notranslate"><span class
 </div>
 </li>
 <li><p>Let <span class="math notranslate nohighlight">\(x\)</span> and <span class="math notranslate nohighlight">\(y\)</span> be real numbers and suppose that <span class="math notranslate nohighlight">\(x=2\)</span> or <span class="math notranslate nohighlight">\(y=-2\)</span>.  Show
-that <span class="math notranslate nohighlight">\(x^2+2x=2y+4\)</span>.</p>
+that <span class="math notranslate nohighlight">\(xy+2x=2y+4\)</span>.</p>
 <div class="highlight-lean notranslate"><div class="highlight"><pre><span></span><span class="kd">example</span> <span class="o">{</span><span class="n">x</span> <span class="n">y</span> <span class="o">:</span> <span class="n">&#8477;</span><span class="o">}</span> <span class="o">(</span><span class="n">h</span> <span class="o">:</span> <span class="n">x</span> <span class="bp">=</span> <span class="mi">2</span> <span class="bp">&#8744;</span> <span class="n">y</span> <span class="bp">=</span> <span class="bp">-</span><span class="mi">2</span><span class="o">)</span> <span class="o">:</span> <span class="n">x</span> <span class="bp">*</span> <span class="n">y</span> <span class="bp">+</span> <span class="mi">2</span> <span class="bp">*</span> <span class="n">x</span> <span class="bp">=</span> <span class="mi">2</span> <span class="bp">*</span> <span class="n">y</span> <span class="bp">+</span> <span class="mi">4</span> <span class="o">:=</span> <span class="kd">by</span>
   <span class="gr">sorry</span>
 </pre></div>
@@ -1469,7 +1469,7 @@ such that <span class="math notranslate nohighlight">\(at&lt;0\)</span>.  Show t
 </div>
 <div class="admonition-solution admonition">
 <p class="admonition-title">Solution</p>
-<p>Let <span class="math notranslate nohighlight">\(x\)</span> be a real number such that <span class="math notranslate nohighlight">\(xt&lt;0\)</span>. We consider separately the cases
+<p>By hypothesis there is a real number, call it <span class="math notranslate nohighlight">\(x\)</span>, such that <span class="math notranslate nohighlight">\(xt&lt;0\)</span>. We consider separately the cases
 <span class="math notranslate nohighlight">\(x\le 0\)</span> and <span class="math notranslate nohighlight">\(0&lt;x\)</span>.</p>
 <p><strong>Case 1</strong> (<span class="math notranslate nohighlight">\(x \le 0\)</span>):  We have <span class="math notranslate nohighlight">\(0&lt;(-x)t\)</span> and <span class="math notranslate nohighlight">\(0 \le -x\)</span>, so we have that
 <span class="math notranslate nohighlight">\(0 &lt; t\)</span>, and so <span class="math notranslate nohighlight">\(t\ne 0\)</span>.</p>
@@ -1477,11 +1477,12 @@ such that <span class="math notranslate nohighlight">\(at&lt;0\)</span>.  Show t
 <div class="math notranslate nohighlight">
 \[\begin{split}0&amp;&lt;-xt\\
 &amp;=x(-t)\end{split}\]</div>
-<p>and <span class="math notranslate nohighlight">\(0 \le x\)</span>, so <span class="math notranslate nohighlight">\(0 &lt; -t\)</span>, so <span class="math notranslate nohighlight">\(t&lt;0\)</span>, so <span class="math notranslate nohighlight">\(t\ne 0\)</span>,</p>
+<p>and <span class="math notranslate nohighlight">\(0 \le x\)</span>, so <span class="math notranslate nohighlight">\(0 &lt; -t\)</span>, so <span class="math notranslate nohighlight">\(t&lt;0\)</span>, so <span class="math notranslate nohighlight">\(t\ne 0\)</span>.</p>
 </div>
 <p>Here is a partial solution in Lean (using <code class="docutils literal notranslate"><span class="pre">obtain</span></code> for the first step to break apart the
-existential, and then again later to perform the case division). Case 2 is missing; do that
-yourself.</p>
+existential, and then again later to perform the case division). The case division comes from the
+lemma <code class="docutils literal notranslate"><span class="pre">le_or_gt</span></code>, which says that if <span class="math notranslate nohighlight">\(s\)</span> and <span class="math notranslate nohighlight">\(t\)</span> are real numbers then
+either <span class="math notranslate nohighlight">\(s \le t\)</span> or <span class="math notranslate nohighlight">\(t &lt; s\)</span>. Case 2 is missing; do that yourself.</p>
 <div class="highlight-lean notranslate"><div class="highlight"><pre><span></span><span class="kd">example</span> <span class="o">{</span><span class="n">t</span> <span class="o">:</span> <span class="n">&#8477;</span><span class="o">}</span> <span class="o">(</span><span class="n">h</span> <span class="o">:</span> <span class="bp">&#8707;</span> <span class="n">a</span> <span class="o">:</span> <span class="n">&#8477;</span><span class="o">,</span> <span class="n">a</span> <span class="bp">*</span> <span class="n">t</span> <span class="bp">&lt;</span> <span class="mi">0</span><span class="o">)</span> <span class="o">:</span> <span class="n">t</span> <span class="bp">&#8800;</span> <span class="mi">0</span> <span class="o">:=</span> <span class="kd">by</span>
   <span class="n">obtain</span> <span class="o">&#10216;</span><span class="n">x</span><span class="o">,</span> <span class="n">hxt</span><span class="o">&#10217;</span> <span class="o">:=</span> <span class="n">h</span>
   <span class="k">have</span> <span class="n">H</span> <span class="o">:=</span> <span class="n">le_or_gt</span> <span class="n">x</span> <span class="mi">0</span>
@@ -1673,9 +1674,8 @@ that <span class="math notranslate nohighlight">\(y^2&gt;x\)</span>.</p>
 </li>
 <li><p>Let <span class="math notranslate nohighlight">\(t\)</span> be a real number, and suppose that there exists a real number <span class="math notranslate nohighlight">\(a\)</span>,
 such that <span class="math notranslate nohighlight">\(at+1&lt;a+t\)</span>.  Show that <span class="math notranslate nohighlight">\(t\ne 1\)</span>.</p>
-<p>As in <a class="reference internal" href="#existential-hypothesis-2"><span class="std std-numref">Example 2.5.2</span></a>, I used the lemma <code class="docutils literal notranslate"><span class="pre">le_or_gt</span></code>, which says
-that if <span class="math notranslate nohighlight">\(s\)</span> and <span class="math notranslate nohighlight">\(t\)</span> are real numbers then
-either <span class="math notranslate nohighlight">\(s \le t\)</span> or <span class="math notranslate nohighlight">\(t &lt; s\)</span>; it can be a useful case division.</p>
+<p>As in <a class="reference internal" href="#existential-hypothesis-2"><span class="std std-numref">Example 2.5.2</span></a>, the lemma <code class="docutils literal notranslate"><span class="pre">le_or_gt</span></code> can provide a
+useful case division.</p>
 <div class="highlight-lean notranslate"><div class="highlight"><pre><span></span><span class="kd">example</span> <span class="o">{</span><span class="n">t</span> <span class="o">:</span> <span class="n">&#8477;</span><span class="o">}</span> <span class="o">(</span><span class="n">h</span> <span class="o">:</span> <span class="bp">&#8707;</span> <span class="n">a</span> <span class="o">:</span> <span class="n">&#8477;</span><span class="o">,</span> <span class="n">a</span> <span class="bp">*</span> <span class="n">t</span> <span class="bp">+</span> <span class="mi">1</span> <span class="bp">&lt;</span> <span class="n">a</span> <span class="bp">+</span> <span class="n">t</span><span class="o">)</span> <span class="o">:</span> <span class="n">t</span> <span class="bp">&#8800;</span> <span class="mi">1</span> <span class="o">:=</span> <span class="kd">by</span>
   <span class="gr">sorry</span>
 </pre></div>
@@ -1689,7 +1689,7 @@ such that <span class="math notranslate nohighlight">\(2a=m\)</span>.  Show that
 </div>
 </li>
 <li><p>Let <span class="math notranslate nohighlight">\(n\)</span> be an integer.
-Show that there exists an integer <span class="math notranslate nohighlight">\(a\)</span>, such that <span class="math notranslate nohighlight">\(2a^3 &#8805; na+7\)</span>.</p>
+Show that there exists an integer <span class="math notranslate nohighlight">\(a\)</span>, such that <span class="math notranslate nohighlight">\(2a^3 \ge na+7\)</span>.</p>
 <div class="highlight-lean notranslate"><div class="highlight"><pre><span></span><span class="kd">example</span> <span class="o">{</span><span class="n">n</span> <span class="o">:</span> <span class="n">&#8484;</span><span class="o">}</span> <span class="o">:</span> <span class="bp">&#8707;</span> <span class="n">a</span><span class="o">,</span> <span class="mi">2</span> <span class="bp">*</span> <span class="n">a</span> <span class="bp">^</span> <span class="mi">3</span> <span class="bp">&#8805;</span> <span class="n">n</span> <span class="bp">*</span> <span class="n">a</span> <span class="bp">+</span> <span class="mi">7</span> <span class="o">:=</span> <span class="kd">by</span>
   <span class="gr">sorry</span>
 </pre></div>
@@ -1710,7 +1710,7 @@ real numbers <span class="math notranslate nohighlight">\(x\)</span>, <span clas
 <dl class="footnote brackets">
 <dt class="label" id="id39"><span class="brackets"><a class="fn-backref" href="#id37">3</a></span></dt>
 <dd><p>Example adapted from Hammack,
-<a class="reference external" href="https://www.people.vcu.edu/~rhammack/BookOfProof/">Book of Proof</a>, Section 7.3.</p>
+<a class="reference external" href="https://archive.org/details/book-of-proof-3rd-edition-2018-richard-hammack">Book of Proof</a>, Section 7.3.</p>
 </dd>
 </dl>
 </section>

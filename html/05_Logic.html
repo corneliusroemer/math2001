@@ -17,7 +17,7 @@
         <script src="_static/jquery.js"></script>
         <script src="_static/underscore.js"></script>
         <script src="_static/doctools.js"></script>
-        <script async="async" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+        <script async="async" src="_static/mathjax/tex-mml-chtml.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -731,7 +731,7 @@ relative awkwardness of the contradiction proofs in <a class="reference internal
 <p class="admonition-title">Problem</p>
 <p>Show that <span class="math notranslate nohighlight">\(\lnot(\forall m :\mathbb{Z}, m\ne 2 \to \exists n:\mathbb{Z},n^2 = m)\)</span> is
 logically equivalent to
-<span class="math notranslate nohighlight">\(\exists m :\mathbb{Z},  m\ne 2\land \forall n :\mathbb{Z},n^2 &#8800; m\)</span>.</p>
+<span class="math notranslate nohighlight">\(\exists m :\mathbb{Z},  m\ne 2\land \forall n :\mathbb{Z},n^2 \ne m\)</span>.</p>
 </div>
 <p>We can prove this in Lean with a calculation using the <code class="docutils literal notranslate"><span class="pre">rel</span></code> tactic, rewriting at each step by
 one of the rules in <a class="reference internal" href="#negation-rule-table"><span class="std std-numref">Table 5.1</span></a>.</p>
@@ -939,7 +939,7 @@ which begins with <code class="docutils literal notranslate"><span class="pre">p
 </div>
 </li>
 <li><p>Show that it is not true that there exists an integer <span class="math notranslate nohighlight">\(a\)</span>,
-such that for all integers <span class="math notranslate nohighlight">\(n\)</span>, <span class="math notranslate nohighlight">\(2a^3 &#8805; na+7\)</span>.</p>
+such that for all integers <span class="math notranslate nohighlight">\(n\)</span>, <span class="math notranslate nohighlight">\(2a^3 \ge na+7\)</span>.</p>
 <p>Suggested structure: Start your proof by negation-normalizing.</p>
 <p>You might find it interesting to compare this fact with Exercise 8 in
 <a class="reference internal" href="02_Proofs_with_Structure.html#exists"><span class="std std-numref">Section 2.5</span></a>.  How is it possible that this statement is false and that one is

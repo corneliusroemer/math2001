@@ -1,9 +1,12 @@
 # Sphinx source for *The Mechanics of Proof*
 
-Sphinx/reST source for the book whose rendered HTML lives in [`../html`](../html).
-The upstream repository publishes only that HTML and the top-level `.rst` files
+Sphinx/reST source for the book. [`../html`](../html) is generated from it: after editing the
+source, run `make html` and copy `_build/html/` over `../html/`.
+
+Upstream (hrmacbeth/math2001) publishes only the rendered HTML and the top-level `.rst` files
 (in `html/_sources`). The 43 section files (`source/chNN_*/*.inc`, `source/Homework/hw0.inc`)
-that those files `.. include::` were reconstructed from the HTML.
+that those files `.. include::` were reconstructed from the HTML, and errata were then applied to
+the source (see the git log).
 
 ## Build
 
@@ -26,11 +29,13 @@ all non-`file://` requests blocked and checks that every formula renders.
 
 ## How faithful it is
 
-At commit `185d7de` (before any edits to content or configuration), with the pinned toolchain in `requirements.txt` (Sphinx 4.2.0, docutils 0.17.1,
-sphinx_rtd_theme 1.0.0, Pygments 2.11.2), `make html` reproduces `../html` **byte for byte**:
+At commit `185d7de` (before any edits to content or configuration), with the pinned toolchain
+in `requirements.txt` (Sphinx 4.2.0, docutils 0.17.1, sphinx_rtd_theme 1.0.0, Pygments 2.11.2),
+`make html` reproduced upstream's `html/` (commit `e660f42`) **byte for byte**:
 every page, `_static/`, `_images/`, `objects.inv` and `searchindex.js`. Only `.buildinfo`
 differs; it is a hash of the exact conf.py values. `make check` (`tools/check_all.py`)
-rebuilds the book and diffs each section against the published HTML.
+rebuilds the book and diffs each section against the committed `../html`, so it now checks that
+`../html` is up to date with the source.
 
 What the HTML could not tell, and so is a best guess:
 

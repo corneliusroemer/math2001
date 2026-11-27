@@ -214,7 +214,7 @@ We just start the induction at that number.
    We prove this by induction on :math:`n`, starting at 2.  The base case, :math:`3^2\geq 2^2+5`, is
    clear.
 
-   Suppose now that for some natural number :math:`k`, it is true that :math:`3 ^k\ge 2^k+5`.  Then
+   Suppose now that for some natural number :math:`k\geq 2`, it is true that :math:`3 ^k\ge 2^k+5`.  Then
 
    .. math::
 

@@ -48,6 +48,11 @@ A comparison tactic for inequalities, or other relations such as congruences: ch
 whose two sides differ by the addition of a positive quantity, a congruence mod 3 whose two sides
 differ by a multiple of 3, etc.
 
+.. rubric:: ``have`` (first use: :numref:`Section %s <tactic_mode>`; with a lemma: :numref:`Section %s <or>`; introducing a new goal: :numref:`Section %s <and>`)
+
+Records a fact (followed by the proof of that fact), which then becomes available as an
+extra hypothesis.
+
 .. rubric:: ``interval_cases`` (first use: :numref:`Section %s <forall_implies>`)
 
 Given a natural-number or integer variable :math:`n` for which numeric upper and lower bounds are
@@ -62,11 +67,6 @@ negation (:math:`\lnot`) goal.
 .. rubric:: ``left`` (first use: :numref:`Section %s <or>`)
 
 Selects the left alternative of an "or" goal (:math:`\lor`).
-
-.. rubric:: ``have`` (first use: :numref:`Section %s <tactic_mode>`; with a lemma: :numref:`Section %s <or>`; introducing a new goal: :numref:`Section %s <and>`)
-
-Records a fact (followed by the proof of that fact), which then becomes available as an
-extra hypothesis.
 
 .. rubric:: ``mod_cases`` (first use: :numref:`Section %s <using_modular>`)
 

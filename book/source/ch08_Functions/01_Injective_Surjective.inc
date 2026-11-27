@@ -404,7 +404,7 @@ Example
 ~~~~~~~
 
 We finish with a relatively hard example.  The proof here is efficient and self-contained but not
-particularly well-motivated.  For an alternative (perhaps more intuitive) approach, combine the last
+particularly well-motivated.  For an alternative (perhaps more intuitive) approach, combine the second to last
 exercise in this section (the one about *strictly monotone* functions) with the idea from
 :numref:`Example %s <cube_inequality>`.
 

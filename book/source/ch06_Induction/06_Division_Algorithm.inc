@@ -65,7 +65,7 @@ places), and :math:`\operatorname{mod}` computes the remainder of :math:`n` on d
    &
    &=(\operatorname{div}(3,4)+1)+1
 
-   0\le 4\cdot 3\le 4^2,4&\ne 3
+   0\le 3\cdot 4\le 4^2,3&\ne 4
    &
    &\qquad
    &

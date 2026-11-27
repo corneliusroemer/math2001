@@ -110,7 +110,7 @@ Example
 You have probably guessed that the colouring can be made consistent in this way for any equivalence
 relation. Let's make this mathematically rigorous.
 
-Let :math:`r` be a relation on a type :math:`\alpha`, denoted :math:`\sim` in infix notation.
+Let :math:`r` be an equivalence relation on a type :math:`\alpha`, denoted :math:`\sim` in infix notation.
 
 .. admonition:: Definition
 
@@ -119,7 +119,7 @@ Let :math:`r` be a relation on a type :math:`\alpha`, denoted :math:`\sim` in in
 
 .. admonition:: Theorem
 
-   If the relation :math:`r` is symmetric and transitive, then for all :math:`a_1` and :math:`a_2`,
+   Since the relation :math:`r` is symmetric and transitive, for all :math:`a_1` and :math:`a_2`,
    if :math:`a_1\sim a_2`, then :math:`[a_1]=[a_2]`.
 
 .. admonition:: Proof
@@ -152,7 +152,7 @@ Let :math:`r` be a relation on a type :math:`\alpha`, denoted :math:`\sim` in in
 
 .. admonition:: Theorem
 
-   If the relation :math:`r` is reflexive, then every :math:`a` is an element of its own equivalence
+   Since the relation :math:`r` is reflexive, every :math:`a` is an element of its own equivalence
    class: :math:`a\in [a]`.
 
 .. admonition:: Proof

@@ -17,9 +17,16 @@ The PDF needs XeLaTeX, latexmk, ImageMagick with librsvg (SVG figures) and the N
 font; on Debian/Ubuntu: `texlive-xetex texlive-latex-extra texlive-fonts-recommended latexmk
 tex-gyre fonts-freefont-otf fonts-noto-core xindy imagemagick librsvg2-bin`.
 
+## Offline use
+
+The built `_build/html` makes no network requests: MathJax 3.2.2 is bundled in
+`source/_static/mathjax` (`mathjax_path` in conf.py), so the folder can be copied anywhere and
+opened from disk. `node tools/offline_check.js _build/html` (Playwright) opens every page with
+all non-`file://` requests blocked and checks that every formula renders.
+
 ## How faithful it is
 
-With the pinned toolchain in `requirements.txt` (Sphinx 4.2.0, docutils 0.17.1,
+At commit `185d7de` (before any edits to content or configuration), with the pinned toolchain in `requirements.txt` (Sphinx 4.2.0, docutils 0.17.1,
 sphinx_rtd_theme 1.0.0, Pygments 2.11.2), `make html` reproduces `../html` **byte for byte**:
 every page, `_static/`, `_images/`, `objects.inv` and `searchindex.js`. Only `.buildinfo`
 differs; it is a hash of the exact conf.py values. `make check` (`tools/check_all.py`)

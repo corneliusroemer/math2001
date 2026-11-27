@@ -53,3 +53,6 @@ latex_elements = {
 \newunicodechar{ℚ}{\ifmmode\mathbb{Q}\else{\mathsymbolfont ℚ}\fi}
 """,
 }
+
+# Serve MathJax from _static so the HTML works offline (no CDN request).
+mathjax_path = "mathjax/tex-mml-chtml.js"

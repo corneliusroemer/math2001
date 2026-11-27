@@ -130,7 +130,7 @@ techniques from :numref:`Section %s <euclid_lemma>`.)
    Also by :numref:`Example %s <bezout_gcd>` (Bézout's identity) there exist integers :math:`x` and
    :math:`y` such that :math:`xa+yb=d`.
 
-   The key calculation is the following  (:math:`\dagger`).:
+   The key calculation is the following  (:math:`\dagger`):
 
    .. math::
 

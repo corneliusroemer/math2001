@@ -384,7 +384,7 @@ Exercises
         sorry
 
 4. Let :math:`x` and :math:`y` be real numbers and suppose that :math:`x=2` or :math:`y=-2`.  Show
-   that :math:`x^2+2x=2y+4`.
+   that :math:`xy+2x=2y+4`.
 
    .. code-block:: lean
 

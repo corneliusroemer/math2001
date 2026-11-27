@@ -13,6 +13,21 @@ macro_rules
 | `(tactic| cancel_discharger) =>`(tactic | fail "cancel failed, could not verify the following side condition:")
 
 /-! ### powers -/
+-- The most recently declared rule is tried first, and a rule whose term fails to elaborate
+-- can still "succeed" (the error is logged, not thrown), so nothing after it is tried.
+-- Hence `pow_eq_zero` (which on `x ^ n = y ^ n` leaves `x = 0`) is tried last, and the
+-- `pow_left_inj` rule (hrmacbeth/math2001#17) uses `rw`, which does throw when the hypothesis
+-- has no `_ ^ n = _ ^ n`, and proves the side conditions only after `rw` has fixed `x` and
+-- `y`. (As a term with `by cancel_discharger` arguments it mangled `x ^ 3 = 0` and hung on
+-- `k ^ 2 < b ^ 2`.)
+macro_rules
+| `(tactic| cancel_aux $a at $h) =>
+  let h := h.raw.getId
+  `(tactic | replace $(mkIdent h):ident := pow_eq_zero (n := $a) $(mkIdent h))
+macro_rules
+| `(tactic| cancel_aux $a at $h) =>
+  let h := h.raw.getId
+  `(tactic | (rw [pow_left_inj (n := $a)] at $(mkIdent h):ident; iterate (on_goal 2 => cancel_discharger)))
 macro_rules
 | `(tactic| cancel_aux $a at $h) =>
   let h := h.raw.getId
@@ -21,10 +36,6 @@ macro_rules
 | `(tactic| cancel_aux $a at $h) =>
   let h := h.raw.getId
   `(tactic | replace $(mkIdent h):ident := le_of_pow_le_pow (n := $a) (by cancel_discharger) (by cancel_discharger) $(mkIdent h))
-macro_rules
-| `(tactic| cancel_aux $a at $h) =>
-  let h := h.raw.getId
-  `(tactic | replace $(mkIdent h):ident := pow_eq_zero (n := $a) $(mkIdent h))
 
 
 /-! ### multiplication, LHS and RHS -/

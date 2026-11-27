@@ -349,9 +349,9 @@ The next example features a new trick.
    Let :math:`m` and :math:`n` be integers, and suppose that :math:`m ^ 2 + n \le 2`.
    Show that :math:`n \le 2`.
 
-We solve this problem by seeing that squares are positive, so :math:`n` must be smaller than
-:math:`m ^ 2 + n`. (Pedantically, "smaller than or equal to".)   So since we have an upper bound, 2,
-for :math:`m ^ 2 + n`, this upper bound must also apply to the smaller number, :math:`n`.
+We solve this problem by seeing that squares are positive or zero, so :math:`n` must be smaller than or equal to
+:math:`m ^ 2 + n`.   So since we have an upper bound, 2,
+for :math:`m ^ 2 + n`, this upper bound must also apply to :math:`n`.
 
 .. admonition:: Solution
 
@@ -360,7 +360,7 @@ for :math:`m ^ 2 + n`, this upper bound must also apply to the smaller number, :
       n&\le m ^ 2 + n\\
       &\le 2.
 
-Lean knows that squares are positive and can deal with this kind of argument silently.
+Lean knows that squares are positive or zero and can deal with this kind of argument silently.
 
 .. code-block:: lean
 

@@ -234,7 +234,7 @@ Example
    .. math::
 
       a &= a \cdot 1 \\
-      &≤ a k \\
+      &\le a k \\
       &= b.
 
 .. code-block:: lean

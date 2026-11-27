@@ -98,7 +98,7 @@ Here is an example of this process.
 
    Show that :math:`\lnot(\forall m :\mathbb{Z}, m\ne 2 \to \exists n:\mathbb{Z},n^2 = m)` is
    logically equivalent to
-   :math:`\exists m :\mathbb{Z},  m\ne 2\land \forall n :\mathbb{Z},n^2 ≠ m`.
+   :math:`\exists m :\mathbb{Z},  m\ne 2\land \forall n :\mathbb{Z},n^2 \ne m`.
 
 We can prove this in Lean with a calculation using the ``rel`` tactic, rewriting at each step by
 one of the rules in :numref:`Table %s <negation_rule_table>`.
@@ -348,7 +348,7 @@ Exercises
          sorry
 
 12. Show that it is not true that there exists an integer :math:`a`,
-    such that for all integers :math:`n`, :math:`2a^3 ≥ na+7`.
+    such that for all integers :math:`n`, :math:`2a^3 \ge na+7`.
 
     Suggested structure: Start your proof by negation-normalizing.
 

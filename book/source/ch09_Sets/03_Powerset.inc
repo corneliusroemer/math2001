@@ -36,7 +36,7 @@ Example
 .. admonition:: Problem
 
    Show that
-   :math:`\{n:\mathbb{N}\mid n\text{ is even}\}\notin\{s:\mathcal{P}(\mathbb{N})\mid 3 ∈s\}`.
+   :math:`\{n:\mathbb{N}\mid n\text{ is even}\}\notin\{s:\mathcal{P}(\mathbb{N})\mid 3 \in s\}`.
 
 .. admonition:: Solution
 

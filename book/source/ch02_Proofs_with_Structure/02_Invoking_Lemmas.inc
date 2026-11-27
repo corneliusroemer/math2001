@@ -137,7 +137,7 @@ Example
 
 .. admonition:: Solution
 
-   It suffices to prove that both :math:`a ^ 2 \le 0` and :math:`a ^ 2 ≥ 0`.  The second is clear
+   It suffices to prove that both :math:`a ^ 2 \le 0` and :math:`a ^ 2 \ge 0`.  The second is clear
    since squares are nonnegative.  For the first,
 
    .. math::
@@ -197,7 +197,7 @@ Exercises
       example {m : ℤ} (hm : m + 1 = 5) : 3 * m ≠ 6 := by
         sorry
 
-2. Let :math:`s` be a rational number for which :math:`3s ≤ -6` and
+2. Let :math:`s` be a rational number for which :math:`3s \le -6` and
    :math:`2s \ge -4`. Show that :math:`s=-2`.
 
    You will probably use the lemma ``le_antisymm``, stating if :math:`x\le y` and

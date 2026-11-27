@@ -248,7 +248,7 @@ Here's an example of how this prime-testing lemma is used.
 
 .. admonition:: Solution
 
-   Clearly :math:`2 ≤ 5`.  Let :math:`m` be a natural number with :math:`1<m<5`.  We must show that
+   Clearly :math:`2 \le 5`.  Let :math:`m` be a natural number with :math:`1<m<5`.  We must show that
    5 is not a multiple of :math:`m`. There are three cases to check:
 
    **Case 1** (:math:`m=2`):  Since 5 lies between the consecutive multiples
@@ -343,9 +343,9 @@ we are showing in this problem that 3, 4, 5 is the smallest solution.
    .. math::
 
       c ^ 2 &= a ^ 2 + b ^ 2 \\
-        &≤ 2 ^ 2 + b ^ 2 \\
+        &\le 2 ^ 2 + b ^ 2 \\
         & = b ^ 2 + 2 \cdot 2 \\
-        & ≤ b ^ 2 + 2 b \\
+        & \le b ^ 2 + 2 b \\
         & < b ^ 2 + 2b + 1\\
         & = (b + 1) ^ 2,
 

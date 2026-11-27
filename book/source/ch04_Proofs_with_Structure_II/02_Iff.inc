@@ -229,7 +229,7 @@ Example
       &= 1^2,
 
    so :math:`-1\le 2a-5\le 1`.  Therefore :math:`2 \cdot 2 \le 2a`, so :math:`2 \le a`, and similarly
-   :math:`2a  ≤ 2 \cdot 3`, so :math:`a \le 3`.  Since :math:`2\le a\le 3`, :math:`a` is 2 or 3.
+   :math:`2a  \le 2 \cdot 3`, so :math:`a \le 3`.  Since :math:`2\le a\le 3`, :math:`a` is 2 or 3.
 
    Conversely, if :math:`a=2` then
 

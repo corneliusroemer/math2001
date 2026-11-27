@@ -426,7 +426,7 @@ for you to check.
 
 .. admonition:: Solution
 
-   Clearly :math:`2 ≤ 79`.  Also notice that :math:`79<9^2`. Let :math:`m` be a natural number with
+   Clearly :math:`2 \le 79`.  Also notice that :math:`79<9^2`. Let :math:`m` be a natural number with
    :math:`1<m<9`.  We will show that 79 is not a multiple of :math:`m`. There are seven cases to
    check:
 

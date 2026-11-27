@@ -16,7 +16,7 @@ Example
 .. admonition:: Problem
 
    Let :math:`t` be a real number.  Show that
-   :math:`t∈\{x:\mathbb{R}\mid-1<x\}\cup \{x:\mathbb{R}\mid x < 1\}`.
+   :math:`t\in\{x:\mathbb{R}\mid-1<x\}\cup \{x:\mathbb{R}\mid x < 1\}`.
 
 .. admonition:: Solution
 
@@ -383,14 +383,14 @@ then ``exhaust``:
         sorry
 
 6. Prove that
-   :math:`\{n:\mathbb{Z}\mid 5\mid n\}\cap \{n:\mathbb{Z}\mid 8\mid n\}⊆\{n:\mathbb{Z}\mid 40\mid n\}`.
+   :math:`\{n:\mathbb{Z}\mid 5\mid n\}\cap \{n:\mathbb{Z}\mid 8\mid n\}\subseteq\{n:\mathbb{Z}\mid 40\mid n\}`.
 
    .. code-block:: lean
 
       example : {n : ℤ | 5 ∣ n} ∩ {n : ℤ | 8 ∣ n} ⊆ {n : ℤ | 40 ∣ n} := by
         sorry
 
-7. Prove that :math:`\{n:\mathbb{Z}\mid 3\mid n\}\cup \{n:\mathbb{Z}\mid 2\mid n\}⊆\{n:\mathbb{Z}\mid n^2\equiv 1\mod 6\}^{c}`.
+7. Prove that :math:`\{n:\mathbb{Z}\mid 3\mid n\}\cup \{n:\mathbb{Z}\mid 2\mid n\}\subseteq\{n:\mathbb{Z}\mid n^2\equiv 1\mod 6\}^{c}`.
 
    .. code-block:: lean
 

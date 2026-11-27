@@ -203,7 +203,7 @@ mean more explicitly.
 
 In this calculation, the rules for preservation of inequalities under multiplication are used
 repeatedly. For example, in the first step, :math:`uy+vx+uv\leq uB+vB+uv`, the given facts that
-:math:`x\leq B` and :math:`y\leq B` are used, together with the rule that inequalities :math:`≤`
+:math:`x\leq B` and :math:`y\leq B` are used, together with the rule that inequalities :math:`\le`
 are preserved under multiplication with a nonnegative constant (here that constant is :math:`u`).
 In the second step, :math:`uB+vB+uv\leq AB+AB+Av`, the given facts
 :math:`u< A` and :math:`v< A` are multiplied by nonnegative constants :math:`B` and :math:`v`.
@@ -451,7 +451,7 @@ three separate squares: :math:`(a ^ 2 (b ^ 2 - c ^ 2)) ^ 2`, :math:`(b ^ 4 - c ^
 .. admonition:: Problem
 
    Let :math:`a`, :math:`b` and :math:`c` be real numbers.  Show that
-   :math:`a ^ 2 (a ^ 6 + 8 b ^ 3 c ^ 3) ≤ (a ^ 4 + b ^ 4 + c ^ 4) ^ 2`.
+   :math:`a ^ 2 (a ^ 6 + 8 b ^ 3 c ^ 3) \le (a ^ 4 + b ^ 4 + c ^ 4) ^ 2`.
 
 .. admonition:: Solution
 

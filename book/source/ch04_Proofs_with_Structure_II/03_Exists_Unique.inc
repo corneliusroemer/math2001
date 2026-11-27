@@ -68,7 +68,7 @@ Example
    .. math::
 
       (y - 2) ^ 2 &= \frac{(1 - y) ^ 2 + (3 - y) ^ 2 - 2}{ 2}\\
-      &≤  \frac{1 + 1 - 2}{2} \\
+      &\le  \frac{1 + 1 - 2}{2} \\
       & = 0.
 
    Also :math:`(y - 2) ^ 2\geq 0`, since squares are positive.  Thus

@@ -205,7 +205,7 @@ the goal state (as displayed in the infoview) is
    h3 : m + 3 ≤ 9
    ⊢ m ≤ 6
 
-The fact :math:`m + 3 ≤ 9`, which was established by the calc block and given the name ``h3``, is
+The fact :math:`m + 3 \le 9`, which was established by the calc block and given the name ``h3``, is
 now available as an additional fact to use in future steps, and indeed it is used in the next step
 (``addarith [h3]``).
 

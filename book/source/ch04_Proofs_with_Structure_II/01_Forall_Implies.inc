@@ -246,7 +246,7 @@ assumed to satisfy:
 
 In Lean, the introduction of both the variables :math:`x` and :math:`y` and the hypothesis
 :math:`x^2+y^2\le 4` is done using the ``intro`` tactic.  To deduce from
-:math:`(x + y) ^ 2 \le 3 ^ 2` that :math:`-3 ≤ x + y` and :math:`x + y ≤ 3`, you will need to use
+:math:`(x + y) ^ 2 \le 3 ^ 2` that :math:`-3 \le x + y` and :math:`x + y \le 3`, you will need to use
 the lemma
 
 .. code-block:: lean
@@ -273,7 +273,7 @@ Likewise for rational numbers, real numbers, ....
 .. admonition:: Problem
 
    Show that for all sufficiently large integers :math:`n`, it is true that
-   :math:`n ^ 3 ≥ 4n ^ 2 + 7`.
+   :math:`n ^ 3 \ge 4n ^ 2 + 7`.
 
 In the solution that follows, "For all :math:`n\geq 5`" is a shorter way of expressing, "Let
 :math:`n` be an integer and suppose that :math:`n\geq 5`".
@@ -289,7 +289,7 @@ In the solution that follows, "For all :math:`n\geq 5`" is a shorter way of expr
       & = 4 n ^ 2 + n ^ 2\\
       & \geq 4 n ^ 2 + 5 ^ 2 \\
       & = 4 n ^ 2 + 7 + 18 \\
-      & ≥ 4 n ^ 2 + 7.
+      & \ge 4 n ^ 2 + 7.
 
 I have provided the notation ``forall_sufficiently_large`` to express this and similar problems in
 Lean.
@@ -422,7 +422,7 @@ Exercises
         sorry
 
 5. Show that for all sufficiently large real numbers :math:`x`,
-   :math:`x ^ 3 + 3 x ≥ 7 x ^ 2 + 12`.
+   :math:`x ^ 3 + 3 x \ge 7 x ^ 2 + 12`.
 
    .. code-block:: lean
 

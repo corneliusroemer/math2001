@@ -337,7 +337,7 @@ Exercises
         sorry
 
 8. Let :math:`n` be an integer.
-   Show that there exists an integer :math:`a`, such that :math:`2a^3 ≥ na+7`.
+   Show that there exists an integer :math:`a`, such that :math:`2a^3 \ge na+7`.
 
    .. code-block:: lean
 

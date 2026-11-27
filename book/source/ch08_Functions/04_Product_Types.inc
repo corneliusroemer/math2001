@@ -594,7 +594,7 @@ Exercises
       example : Surjective (fun ((x, y) : ℚ × ℚ) ↦ x ^ 2 - y ^ 2) := by
         sorry
 
-5. Consider the function :math:`(a,b)\mapsto a^b` from :math:`\mathbb{Q}× \mathbb{N}` to
+5. Consider the function :math:`(a,b)\mapsto a^b` from :math:`\mathbb{Q}\times \mathbb{N}` to
    :math:`\mathbb{Q}`. Show that this function is surjective.
 
    .. code-block:: lean

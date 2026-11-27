@@ -42,6 +42,7 @@ Tries to perform essentially the following:
 
 ```
 set_option push_neg.use_distrib true
+set_option quotPrecheck false
 
 attribute [-simp] ne_eq
 attribute [-ext] Prod.ext
@@ -52,7 +53,10 @@ attribute [-norm_num] Mathlib.Meta.NormNum.evalNatDvd
 -/
 elab "math2001_init" : command => do
   trySetOptions #[
-    ⟨`push_neg.use_distrib, true⟩
+    ⟨`push_neg.use_distrib, true⟩,
+    -- `local infix "∼" => fun x y ↦ ...` (Chapter 10) needs this: the default precheck
+    -- rejects notation whose body uses `≤`, `≡` and other `binrel%` operators.
+    ⟨`quotPrecheck, false⟩
   ]
   tryEraseAttrs #[
     ⟨`simp, #[`ne_eq]⟩,

@@ -672,8 +672,8 @@ following identity.
    .. math::
 
       L(a,b)a+R(a,b)b
-      &=-1\cdot -a+0\cdot b\\
-      &=a\\
+      &=-1\cdot a+0\cdot b\\
+      &=-a\\
       &=\operatorname{gcd}(a,b).
 
 Here is the same proof in Lean.

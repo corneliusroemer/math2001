@@ -523,7 +523,7 @@ Exercises
         sorry
 
 10. Prove or disprove that
-    :math:`\{n:\mathbb{Z} n\mid\text{ is even}\}=\{a:\mathbb{Z} \mid a\equiv 6\mod 2\}`.
+    :math:`\{n:\mathbb{Z} \mid n\text{ is even}\}=\{a:\mathbb{Z} \mid a\equiv 6\mod 2\}`.
 
     .. code-block:: lean
 
